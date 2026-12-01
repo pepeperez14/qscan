@@ -1,10 +1,10 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-11-27",
+ "ultima_fecha": "2026-12-01",
  "escenarios": {
   "corto": {
-   "ultimo_rebalanceo": "2026-11-23",
+   "ultimo_rebalanceo": "2026-12-01",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
@@ -44,60 +44,122 @@
       }
      },
      "costes_acumulados": 1026.2520751953125,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
-     "descartadas": [
+     "ordenes_pendientes": [
       {
-       "symbol": "^VIX",
-       "lado": "compra",
-       "importe_eur": 1039.13,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.04
+       "symbol": "BILL",
+       "lado": "venta"
       },
       {
-       "symbol": "USDG/USD",
+       "symbol": "CBOX",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BAYN.DE",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PGNY",
+       "lado": "venta"
+      },
+      {
+       "symbol": "LBTYK",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RLI",
+       "lado": "venta"
+      },
+      {
+       "symbol": "TRUP",
+       "lado": "venta"
+      },
+      {
+       "symbol": "INSM",
        "lado": "compra",
-       "importe_eur": 1039.13,
+       "importe_eur": 2628.52
+      },
+      {
+       "symbol": "TGLS",
+       "lado": "compra",
+       "importe_eur": 1617.86
+      },
+      {
+       "symbol": "WNTR",
+       "lado": "compra",
+       "importe_eur": 4265.02
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4265.02
+      },
+      {
+       "symbol": "KYMR",
+       "lado": "compra",
+       "importe_eur": 1833.14
+      },
+      {
+       "symbol": "VRDN",
+       "lado": "compra",
+       "importe_eur": 2049.08
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4265.02
+      },
+      {
+       "symbol": "BUG",
+       "lado": "compra",
+       "importe_eur": 2696.2
+      }
+     ],
+     "creadas_el": "2026-12-01",
+     "descartadas": [
+      {
+       "symbol": "^BSESN",
+       "lado": "compra",
+       "importe_eur": 1066.26,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 6.2
+       "coste_evitado_eur": 2.07
+      },
+      {
+       "symbol": "CPG.L",
+       "lado": "compra",
+       "importe_eur": 1066.26,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.53
       },
       {
        "symbol": "BIL",
        "lado": "compra",
-       "importe_eur": 1039.13,
+       "importe_eur": 1066.26,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.62
+       "coste_evitado_eur": 1.64
       },
       {
-       "symbol": "USDBRL=X",
+       "symbol": "USDZAR=X",
        "lado": "compra",
-       "importe_eur": 1039.13,
+       "importe_eur": 1066.26,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.52
+       "coste_evitado_eur": 1.53
       },
       {
-       "symbol": "UNG",
+       "symbol": "CANE",
        "lado": "compra",
-       "importe_eur": 1039.13,
+       "importe_eur": 1066.26,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.04
+       "coste_evitado_eur": 2.07
       },
       {
-       "symbol": "XBIL",
+       "symbol": "IQMM",
        "lado": "compra",
-       "importe_eur": 1039.13,
+       "importe_eur": 1066.26,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.42
-      },
-      {
-       "symbol": "TBLL",
-       "lado": "compra",
-       "importe_eur": 1039.13,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.42
+       "coste_evitado_eur": 1.43
       }
      ],
-     "ahorro_acumulado": 229.93
+     "ahorro_acumulado": 240.2
     },
     "etoro": {
      "efectivo": 9401.68359375,
@@ -128,79 +190,130 @@
       }
      },
      "costes_acumulados": 1504.9637451171875,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "BILL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PGNY",
+       "lado": "venta"
+      },
+      {
+       "symbol": "LBTYK",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RLI",
+       "lado": "venta"
+      },
+      {
+       "symbol": "TRUP",
+       "lado": "venta"
+      },
+      {
+       "symbol": "INSM",
+       "lado": "compra",
+       "importe_eur": 2553.35
+      },
+      {
+       "symbol": "WNTR",
+       "lado": "compra",
+       "importe_eur": 4143.06
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4143.06
+      },
+      {
+       "symbol": "VRDN",
+       "lado": "compra",
+       "importe_eur": 1990.48
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4143.06
+      },
+      {
+       "symbol": "BUG",
+       "lado": "compra",
+       "importe_eur": 2619.1
+      }
+     ],
+     "creadas_el": "2026-12-01",
      "descartadas": [
       {
-       "symbol": "^VIX",
+       "symbol": "TGLS",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1571.6,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "CBOX",
+       "symbol": "^BSESN",
        "lado": "compra",
-       "importe_eur": 1104.37,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 0.0
-      },
-      {
-       "symbol": "BAYN.DE",
-       "lado": "compra",
-       "importe_eur": 1201.22,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "USDG/USD",
+       "symbol": "CPG.L",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
        "symbol": "BIL",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "USDBRL=X",
+       "symbol": "USDZAR=X",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "UNG",
+       "symbol": "CANE",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "XBIL",
+       "symbol": "KYMR",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1780.72,
        "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 0.0
+       "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "TBLL",
+       "symbol": "LFTO",
+       "lado": "ajuste",
+       "importe_eur": 1673.31,
+       "motivo": "ajuste por debajo del mínimo rentable",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "IQMM",
        "lado": "compra",
-       "importe_eur": 1011.65,
+       "importe_eur": 1035.77,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 0.0
       }
      ],
-     "ahorro_acumulado": 575.96
+     "ahorro_acumulado": 590.36
     }
    }
   },
   "medio": {
-   "ultimo_rebalanceo": "2026-11-02",
+   "ultimo_rebalanceo": "2026-12-01",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
@@ -268,39 +381,171 @@
       }
      },
      "costes_acumulados": 293.64787282779366,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "CDNA",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ZEC/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ABN.AS",
+       "lado": "venta"
+      },
+      {
+       "symbol": "HZO",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RCEL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "AOUT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PAYC",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BHYP",
+       "lado": "venta"
+      },
+      {
+       "symbol": "HALO",
+       "lado": "venta"
+      },
+      {
+       "symbol": "OPRT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ARX",
+       "lado": "venta"
+      },
+      {
+       "symbol": "VRA",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ANF",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BRZE",
+       "lado": "compra",
+       "importe_eur": 2440.27
+      },
+      {
+       "symbol": "GDYN",
+       "lado": "compra",
+       "importe_eur": 1900.34
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4551.27
+      },
+      {
+       "symbol": "QIA.DE",
+       "lado": "compra",
+       "importe_eur": 1137.82
+      },
+      {
+       "symbol": "BUG",
+       "lado": "compra",
+       "importe_eur": 1137.82
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4551.27
+      },
+      {
+       "symbol": "PRTH",
+       "lado": "compra",
+       "importe_eur": 1580.36
+      },
+      {
+       "symbol": "SGHT",
+       "lado": "compra",
+       "importe_eur": 2117.56
+      },
+      {
+       "symbol": "GKOS",
+       "lado": "compra",
+       "importe_eur": 1718.1
+      },
+      {
+       "symbol": "GMAB",
+       "lado": "compra",
+       "importe_eur": 1294.17
+      },
+      {
+       "symbol": "BMBL",
+       "lado": "compra",
+       "importe_eur": 2537.01
+      },
+      {
+       "symbol": "VIA",
+       "lado": "compra",
+       "importe_eur": 1940.78
+      },
+      {
+       "symbol": "SGRY",
+       "lado": "compra",
+       "importe_eur": 1758.81
+      },
+      {
+       "symbol": "CBRL",
+       "lado": "compra",
+       "importe_eur": 1567.71
+      },
+      {
+       "symbol": "SN",
+       "lado": "compra",
+       "importe_eur": 1195.53
+      }
+     ],
+     "creadas_el": "2026-12-01",
      "descartadas": [
       {
-       "symbol": "USDTRY=X",
+       "symbol": "FLOT",
        "lado": "compra",
-       "importe_eur": 1043.78,
+       "importe_eur": 1137.82,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.52
+       "coste_evitado_eur": 1.68
+      },
+      {
+       "symbol": "USDPLN=X",
+       "lado": "compra",
+       "importe_eur": 1137.82,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.57
       },
       {
        "symbol": "BNO",
        "lado": "compra",
-       "importe_eur": 1043.78,
+       "importe_eur": 1137.82,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.04
+       "coste_evitado_eur": 2.14
       },
       {
-       "symbol": "FLOT",
+       "symbol": "^BSESN",
        "lado": "compra",
-       "importe_eur": 1043.78,
+       "importe_eur": 1137.82,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.63
-      },
-      {
-       "symbol": "^VIX",
-       "lado": "compra",
-       "importe_eur": 1043.78,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.04
+       "coste_evitado_eur": 2.14
       }
      ],
-     "ahorro_acumulado": 73.85
+     "ahorro_acumulado": 81.38
     },
     "etoro": {
      "efectivo": 6666.393574744459,
@@ -351,81 +596,182 @@
       }
      },
      "costes_acumulados": 557.2339662668436,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "CDNA",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ZEC/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "HZO",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RCEL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "AOUT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "OPRT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ARX",
+       "lado": "venta"
+      },
+      {
+       "symbol": "VRA",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ANF",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "NIQ",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BRZE",
+       "lado": "compra",
+       "importe_eur": 2451.82
+      },
+      {
+       "symbol": "GDYN",
+       "lado": "compra",
+       "importe_eur": 1909.34
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4572.82
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4572.82
+      },
+      {
+       "symbol": "SGHT",
+       "lado": "compra",
+       "importe_eur": 2127.58
+      },
+      {
+       "symbol": "BMBL",
+       "lado": "compra",
+       "importe_eur": 2549.02
+      },
+      {
+       "symbol": "VIA",
+       "lado": "compra",
+       "importe_eur": 1949.97
+      }
+     ],
+     "creadas_el": "2026-12-01",
      "descartadas": [
       {
-       "symbol": "BBH",
+       "symbol": "QIA.DE",
        "lado": "compra",
-       "importe_eur": 1037.89,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 0.0
-      },
-      {
-       "symbol": "PAYC",
-       "lado": "compra",
-       "importe_eur": 1525.27,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 1.8
-      },
-      {
-       "symbol": "USDTRY=X",
-       "lado": "compra",
-       "importe_eur": 1037.89,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 1.8
-      },
-      {
-       "symbol": "BNO",
-       "lado": "compra",
-       "importe_eur": 1037.89,
+       "importe_eur": 1143.2,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
        "symbol": "FLOT",
        "lado": "compra",
-       "importe_eur": 1037.89,
+       "importe_eur": 1143.2,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "^VIX",
+       "symbol": "USDPLN=X",
        "lado": "compra",
-       "importe_eur": 1037.89,
+       "importe_eur": 1143.2,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "BHYP",
+       "symbol": "BUG",
        "lado": "compra",
-       "importe_eur": 1533.44,
+       "importe_eur": 1143.2,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 0.0
       },
       {
-       "symbol": "RCEL",
-       "lado": "ajuste",
-       "importe_eur": 1006.23,
-       "motivo": "ajuste por debajo del mínimo rentable",
-       "coste_evitado_eur": 1.8
-      },
-      {
-       "symbol": "HALO",
+       "symbol": "BNO",
        "lado": "compra",
-       "importe_eur": 1219.44,
+       "importe_eur": 1143.2,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "HNGE",
+       "symbol": "^BSESN",
        "lado": "compra",
-       "importe_eur": 1614.97,
+       "importe_eur": 1143.2,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "PRTH",
+       "lado": "compra",
+       "importe_eur": 1587.84,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "GKOS",
+       "lado": "compra",
+       "importe_eur": 1726.23,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "BBH",
+       "lado": "compra",
+       "importe_eur": 1143.2,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 0.0
+      },
+      {
+       "symbol": "GMAB",
+       "lado": "compra",
+       "importe_eur": 1300.3,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "SGRY",
+       "lado": "compra",
+       "importe_eur": 1767.14,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "CBRL",
+       "lado": "compra",
+       "importe_eur": 1575.13,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "SN",
+       "lado": "compra",
+       "importe_eur": 1201.19,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       }
      ],
-     "ahorro_acumulado": 137.85
+     "ahorro_acumulado": 157.65
     }
    }
   },
@@ -658,14 +1004,14 @@
    }
   },
   "combinada": {
-   "ultimo_rebalanceo": "2026-11-02",
+   "ultimo_rebalanceo": "2026-12-01",
    "pesos_evidencia": {
     "pesos": {
-     "corto": 0.5954198473282443,
-     "medio": 0.40458015267175573,
+     "corto": 0.675,
+     "medio": 0.325,
      "largo": 0.0
     },
-    "nota": "por evidencia de la validación (corto 60% · medio 40%)"
+    "nota": "por evidencia de la validación (corto 68% · medio 32%)"
    },
    "brokers": {
     "trade_republic": {
@@ -737,53 +1083,181 @@
       }
      },
      "costes_acumulados": 497.5690002441406,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "DBK.DE",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ABN.AS",
+       "lado": "venta"
+      },
+      {
+       "symbol": "SGRY",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ENOR",
+       "lado": "venta"
+      },
+      {
+       "symbol": "XMR/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "HURN",
+       "lado": "venta"
+      },
+      {
+       "symbol": "CART",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RRC",
+       "lado": "venta"
+      },
+      {
+       "symbol": "WST",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BBH",
+       "lado": "venta"
+      },
+      {
+       "symbol": "AOUT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PAYC",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ZEC/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BHYP",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RCEL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "INSM",
+       "lado": "compra",
+       "importe_eur": 2441.3
+      },
+      {
+       "symbol": "TGLS",
+       "lado": "compra",
+       "importe_eur": 1539.05
+      },
+      {
+       "symbol": "WNTR",
+       "lado": "compra",
+       "importe_eur": 3226.48
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4292.71
+      },
+      {
+       "symbol": "CPG.L",
+       "lado": "compra",
+       "importe_eur": 1073.18
+      },
+      {
+       "symbol": "KYMR",
+       "lado": "compra",
+       "importe_eur": 1892.42
+      },
+      {
+       "symbol": "LFTO",
+       "lado": "compra",
+       "importe_eur": 2052.51
+      },
+      {
+       "symbol": "VRDN",
+       "lado": "compra",
+       "importe_eur": 2394.82
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4292.71
+      },
+      {
+       "symbol": "BUG",
+       "lado": "compra",
+       "importe_eur": 1901.02
+      },
+      {
+       "symbol": "GDYN",
+       "lado": "compra",
+       "importe_eur": 1760.09
+      },
+      {
+       "symbol": "QIA.DE",
+       "lado": "compra",
+       "importe_eur": 1073.18
+      }
+     ],
+     "creadas_el": "2026-12-01",
      "descartadas": [
       {
-       "symbol": "BNO",
+       "symbol": "^BSESN",
        "lado": "compra",
-       "importe_eur": 1082.45,
+       "importe_eur": 1073.18,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.08
+       "coste_evitado_eur": 2.07
       },
       {
-       "symbol": "^VIX",
+       "symbol": "BIL",
        "lado": "compra",
-       "importe_eur": 1082.45,
+       "importe_eur": 1073.18,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.08
+       "coste_evitado_eur": 1.64
       },
       {
-       "symbol": "USDMXN=X",
+       "symbol": "USDZAR=X",
        "lado": "compra",
-       "importe_eur": 1082.45,
+       "importe_eur": 1073.18,
        "motivo": "alfa esperado por debajo del coste de entrada",
        "coste_evitado_eur": 1.54
       },
       {
-       "symbol": "TLT",
+       "symbol": "CANE",
        "lado": "compra",
-       "importe_eur": 1082.45,
+       "importe_eur": 1073.18,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.65
-      },
-      {
-       "symbol": "USDTRY=X",
-       "lado": "compra",
-       "importe_eur": 1082.45,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.54
+       "coste_evitado_eur": 2.07
       },
       {
        "symbol": "FLOT",
        "lado": "compra",
-       "importe_eur": 1082.45,
+       "importe_eur": 1073.18,
        "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.65
+       "coste_evitado_eur": 1.64
+      },
+      {
+       "symbol": "USDPLN=X",
+       "lado": "compra",
+       "importe_eur": 1073.18,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.54
+      },
+      {
+       "symbol": "BNO",
+       "lado": "compra",
+       "importe_eur": 1073.18,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 2.07
       }
      ],
-     "ahorro_acumulado": 32.41
+     "ahorro_acumulado": 44.98
     },
     "etoro": {
      "efectivo": 14452.1279296875,
@@ -822,95 +1296,164 @@
       }
      },
      "costes_acumulados": 900.5067138671875,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "SGRY",
+       "lado": "venta"
+      },
+      {
+       "symbol": "XMR/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "HURN",
+       "lado": "venta"
+      },
+      {
+       "symbol": "AOUT",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ZEC/USD",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BHYP",
+       "lado": "venta"
+      },
+      {
+       "symbol": "RCEL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "INSM",
+       "lado": "compra",
+       "importe_eur": 2469.12
+      },
+      {
+       "symbol": "WNTR",
+       "lado": "compra",
+       "importe_eur": 3263.25
+      },
+      {
+       "symbol": "VVV/USD",
+       "lado": "compra",
+       "importe_eur": 4341.64
+      },
+      {
+       "symbol": "KYMR",
+       "lado": "compra",
+       "importe_eur": 1913.99
+      },
+      {
+       "symbol": "LFTO",
+       "lado": "compra",
+       "importe_eur": 2075.9
+      },
+      {
+       "symbol": "VRDN",
+       "lado": "compra",
+       "importe_eur": 2422.11
+      },
+      {
+       "symbol": "FIRY",
+       "lado": "compra",
+       "importe_eur": 4341.64
+      },
+      {
+       "symbol": "BUG",
+       "lado": "compra",
+       "importe_eur": 1922.69
+      }
+     ],
+     "creadas_el": "2026-12-01",
      "descartadas": [
       {
-       "symbol": "BNO",
+       "symbol": "TGLS",
        "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1556.59,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "ENOR",
+       "symbol": "^BSESN",
        "lado": "compra",
-       "importe_eur": 1084.99,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 0.0
-      },
-      {
-       "symbol": "^VIX",
-       "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "USDMXN=X",
+       "symbol": "CPG.L",
        "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "TLT",
+       "symbol": "BIL",
        "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "CART",
+       "symbol": "USDZAR=X",
        "lado": "compra",
-       "importe_eur": 1465.18,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "RRC",
+       "symbol": "CANE",
        "lado": "compra",
-       "importe_eur": 1258.59,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "WST",
+       "symbol": "BRZE",
+       "lado": "ajuste",
+       "importe_eur": 1446.96,
+       "motivo": "ajuste por debajo del mínimo rentable",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "GDYN",
        "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1780.15,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "BBH",
+       "symbol": "QIA.DE",
        "lado": "compra",
-       "importe_eur": 1084.99,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 0.0
-      },
-      {
-       "symbol": "PAYC",
-       "lado": "compra",
-       "importe_eur": 1791.67,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 1.8
-      },
-      {
-       "symbol": "USDTRY=X",
-       "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
        "symbol": "FLOT",
        "lado": "compra",
-       "importe_eur": 1084.99,
+       "importe_eur": 1085.41,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "USDPLN=X",
+       "lado": "compra",
+       "importe_eur": 1085.41,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 1.8
+      },
+      {
+       "symbol": "BNO",
+       "lado": "compra",
+       "importe_eur": 1085.41,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       }
      ],
-     "ahorro_acumulado": 55.8
+     "ahorro_acumulado": 77.4
     }
    }
   }
