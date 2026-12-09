@@ -1,147 +1,63 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-12-07",
+ "ultima_fecha": "2026-12-08",
  "escenarios": {
   "corto": {
    "ultimo_rebalanceo": "2026-12-07",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
-     "efectivo": 4420.623046875,
+     "efectivo": 4314.62158203125,
      "posiciones": {
-      "LFTO": {
-       "unidades": 197.5363006591797,
-       "coste_eur": 4155.54
+      "EWZS": {
+       "unidades": 286.16009521484375,
+       "coste_eur": 2812.33
       },
-      "INSM": {
-       "unidades": 16.67072868347168,
-       "coste_eur": 2627.52
+      "PUIG.MC": {
+       "unidades": 48.66865158081055,
+       "coste_eur": 1110.2
       },
-      "TGLS": {
-       "unidades": 31.47934341430664,
-       "coste_eur": 1616.86
+      "IQMX": {
+       "unidades": 160.9017791748047,
+       "coste_eur": 1263.42
       },
-      "WNTR": {
-       "unidades": 221.59158325195312,
-       "coste_eur": 4264.02
+      "WFF": {
+       "unidades": 29616.044921875,
+       "coste_eur": 4443.78
       },
-      "VVV/USD": {
-       "unidades": 184.61093139648438,
-       "coste_eur": 4264.02
+      "ALGO/USD": {
+       "unidades": 26821.99609375,
+       "coste_eur": 2744.84
       },
-      "KYMR": {
-       "unidades": 11.410530090332031,
-       "coste_eur": 1832.14
+      "SLGL": {
+       "unidades": 17.731040954589844,
+       "coste_eur": 3427.61
       },
-      "VRDN": {
-       "unidades": 57.64778137207031,
-       "coste_eur": 2048.08
+      "PBLS": {
+       "unidades": 51.27225112915039,
+       "coste_eur": 1717.05
       },
-      "FIRY": {
-       "unidades": 285.76275634765625,
-       "coste_eur": 4264.02
+      "LAES": {
+       "unidades": 641.2642822265625,
+       "coste_eur": 2104.43
       },
-      "BUG": {
-       "unidades": 58.66682434082031,
-       "coste_eur": 2695.2
+      "FISN": {
+       "unidades": 1188.9207763671875,
+       "coste_eur": 3480.31
+      },
+      "KSTR": {
+       "unidades": 102.3852310180664,
+       "coste_eur": 1812.71
+      },
+      "BWET": {
+       "unidades": 5.94102668762207,
+       "coste_eur": 4443.78
       }
      },
-     "costes_acumulados": 1089.3746337890625,
-     "ordenes_pendientes": [
-      {
-       "symbol": "LFTO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "INSM",
-       "lado": "venta"
-      },
-      {
-       "symbol": "TGLS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "WNTR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "VVV/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "KYMR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "VRDN",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FIRY",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BUG",
-       "lado": "venta"
-      },
-      {
-       "symbol": "EWZS",
-       "lado": "compra",
-       "importe_eur": 2813.33
-      },
-      {
-       "symbol": "PUIG.MC",
-       "lado": "compra",
-       "importe_eur": 1111.2
-      },
-      {
-       "symbol": "IQMX",
-       "lado": "compra",
-       "importe_eur": 1264.42
-      },
-      {
-       "symbol": "WFF",
-       "lado": "compra",
-       "importe_eur": 4444.78
-      },
-      {
-       "symbol": "ALGO/USD",
-       "lado": "compra",
-       "importe_eur": 2745.84
-      },
-      {
-       "symbol": "SLGL",
-       "lado": "compra",
-       "importe_eur": 3428.61
-      },
-      {
-       "symbol": "PBLS",
-       "lado": "compra",
-       "importe_eur": 1718.05
-      },
-      {
-       "symbol": "LAES",
-       "lado": "compra",
-       "importe_eur": 2105.43
-      },
-      {
-       "symbol": "FISN",
-       "lado": "compra",
-       "importe_eur": 3481.31
-      },
-      {
-       "symbol": "KSTR",
-       "lado": "compra",
-       "importe_eur": 1813.71
-      },
-      {
-       "symbol": "BWET",
-       "lado": "compra",
-       "importe_eur": 4444.78
-      }
-     ],
-     "creadas_el": "2026-12-07",
+     "costes_acumulados": 1175.8724365234375,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "USDMXN=X",
@@ -175,104 +91,40 @@
      "ahorro_acumulado": 247.65
     },
     "etoro": {
-     "efectivo": 7650.56787109375,
+     "efectivo": 9938.2294921875,
      "posiciones": {
-      "LFTO": {
-       "unidades": 192.32119750976562,
-       "coste_eur": 4044.8199999999997
+      "EWZS": {
+       "unidades": 278.72265625,
+       "coste_eur": 2739.51
       },
-      "INSM": {
-       "unidades": 16.19277000427246,
-       "coste_eur": 2551.5499999999997
+      "WFF": {
+       "unidades": 28840.689453125,
+       "coste_eur": 4326.36
       },
-      "WNTR": {
-       "unidades": 215.28402709960938,
-       "coste_eur": 4143.06
+      "ALGO/USD": {
+       "unidades": 25993.73046875,
+       "coste_eur": 2671.99
       },
-      "VVV/USD": {
-       "unidades": 178.49679565429688,
-       "coste_eur": 4141.26
+      "SLGL": {
+       "unidades": 17.265851974487305,
+       "coste_eur": 3336.85
       },
-      "VRDN": {
-       "unidades": 55.98982620239258,
-       "coste_eur": 1988.68
+      "LAES": {
+       "unidades": 624.3436279296875,
+       "coste_eur": 2048.39
       },
-      "FIRY": {
-       "unidades": 277.60504150390625,
-       "coste_eur": 4141.26
+      "FISN": {
+       "unidades": 1157.7337646484375,
+       "coste_eur": 3388.1699999999996
       },
-      "BUG": {
-       "unidades": 57.004642486572266,
-       "coste_eur": 2619.1
+      "BWET": {
+       "unidades": 5.785872936248779,
+       "coste_eur": 4328.16
       }
      },
-     "costes_acumulados": 1576.7828369140625,
-     "ordenes_pendientes": [
-      {
-       "symbol": "LFTO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "INSM",
-       "lado": "venta"
-      },
-      {
-       "symbol": "WNTR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "VVV/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "VRDN",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FIRY",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BUG",
-       "lado": "venta"
-      },
-      {
-       "symbol": "EWZS",
-       "lado": "compra",
-       "importe_eur": 2739.51
-      },
-      {
-       "symbol": "WFF",
-       "lado": "compra",
-       "importe_eur": 4328.16
-      },
-      {
-       "symbol": "ALGO/USD",
-       "lado": "compra",
-       "importe_eur": 2673.79
-      },
-      {
-       "symbol": "SLGL",
-       "lado": "compra",
-       "importe_eur": 3338.65
-      },
-      {
-       "symbol": "LAES",
-       "lado": "compra",
-       "importe_eur": 2050.19
-      },
-      {
-       "symbol": "FISN",
-       "lado": "compra",
-       "importe_eur": 3389.97
-      },
-      {
-       "symbol": "BWET",
-       "lado": "compra",
-       "importe_eur": 4328.16
-      }
-     ],
-     "creadas_el": "2026-12-07",
+     "costes_acumulados": 1677.7486572265625,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "PUIG.MC",
@@ -340,12 +192,8 @@
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
-     "efectivo": 2146.376708984375,
+     "efectivo": 4174.775324074062,
      "posiciones": {
-      "HZO": {
-       "unidades": 41.911293029785156,
-       "coste_eur": 1888.41
-      },
       "BBH": {
        "unidades": 4.555685043334961,
        "coste_eur": 1042.78
@@ -411,7 +259,7 @@
        "coste_eur": 1194.53
       }
      },
-     "costes_acumulados": 403.2392272949219,
+     "costes_acumulados": 405.76241864975526,
      "ordenes_pendientes": [],
      "creadas_el": null,
      "descartadas": [
@@ -447,12 +295,8 @@
      "ahorro_acumulado": 81.38
     },
     "etoro": {
-     "efectivo": 14799.4853515625,
+     "efectivo": 16816.110418750475,
      "posiciones": {
-      "HZO": {
-       "unidades": 41.67424011230469,
-       "coste_eur": 1877.26
-      },
       "BRZE": {
        "unidades": 56.915401458740234,
        "coste_eur": 2450.02
@@ -482,7 +326,7 @@
        "coste_eur": 1948.17
       }
      },
-     "costes_acumulados": 687.6043090820312,
+     "costes_acumulados": 690.4140264743214,
      "ordenes_pendientes": [],
      "creadas_el": null,
      "descartadas": [
