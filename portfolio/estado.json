@@ -1,10 +1,10 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-12-11",
+ "ultima_fecha": "2026-12-15",
  "escenarios": {
   "corto": {
-   "ultimo_rebalanceo": "2026-12-07",
+   "ultimo_rebalanceo": "2026-12-15",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
@@ -56,39 +56,151 @@
       }
      },
      "costes_acumulados": 1175.8724365234375,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
-     "descartadas": [
+     "ordenes_pendientes": [
       {
-       "symbol": "USDMXN=X",
-       "lado": "compra",
-       "importe_eur": 1111.2,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.56
+       "symbol": "EWZS",
+       "lado": "venta"
       },
       {
-       "symbol": "SOYB",
-       "lado": "compra",
-       "importe_eur": 1111.2,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.11
+       "symbol": "PUIG.MC",
+       "lado": "venta"
       },
       {
-       "symbol": "^N225",
-       "lado": "compra",
-       "importe_eur": 1111.2,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 2.11
+       "symbol": "IQMX",
+       "lado": "venta"
       },
       {
-       "symbol": "BIL",
+       "symbol": "SLGL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "PBLS",
+       "lado": "venta"
+      },
+      {
+       "symbol": "LAES",
+       "lado": "venta"
+      },
+      {
+       "symbol": "FISN",
+       "lado": "venta"
+      },
+      {
+       "symbol": "KSTR",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BWET",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ANVS",
        "lado": "compra",
-       "importe_eur": 1111.2,
-       "motivo": "alfa esperado por debajo del coste de entrada",
-       "coste_evitado_eur": 1.67
+       "importe_eur": 4169.8
+      },
+      {
+       "symbol": "BAH",
+       "lado": "compra",
+       "importe_eur": 2082.99
+      },
+      {
+       "symbol": "MRO.L",
+       "lado": "compra",
+       "importe_eur": 1042.45
+      },
+      {
+       "symbol": "PEPE/USD",
+       "lado": "compra",
+       "importe_eur": 4169.8
+      },
+      {
+       "symbol": "SMMT",
+       "lado": "compra",
+       "importe_eur": 4169.8
+      },
+      {
+       "symbol": "CHTR",
+       "lado": "compra",
+       "importe_eur": 2770.45
+      },
+      {
+       "symbol": "RELY",
+       "lado": "compra",
+       "importe_eur": 2467.76
+      },
+      {
+       "symbol": "BNED",
+       "lado": "compra",
+       "importe_eur": 2206.57
       }
      ],
-     "ahorro_acumulado": 247.65
+     "creadas_el": "2026-12-15",
+     "descartadas": [
+      {
+       "symbol": "WFF",
+       "lado": "venta",
+       "importe_eur": 4443.78,
+       "motivo": "el candidato no supera el coste del cambio",
+       "coste_evitado_eur": 27.55
+      },
+      {
+       "symbol": "ALGO/USD",
+       "lado": "venta",
+       "importe_eur": 2744.84,
+       "motivo": "el candidato no supera el coste del cambio",
+       "coste_evitado_eur": 29.45
+      },
+      {
+       "symbol": "ICLO",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.42
+      },
+      {
+       "symbol": "CT=F",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 2.04
+      },
+      {
+       "symbol": "VGLT",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.63
+      },
+      {
+       "symbol": "^GSPTSE",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 2.04
+      },
+      {
+       "symbol": "USDCHF=X",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.52
+      },
+      {
+       "symbol": "HYEM",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.42
+      },
+      {
+       "symbol": "BENJ",
+       "lado": "compra",
+       "importe_eur": 1042.45,
+       "motivo": "alfa esperado por debajo del coste de entrada",
+       "coste_evitado_eur": 1.42
+      }
+     ],
+     "ahorro_acumulado": 316.14
     },
     "etoro": {
      "efectivo": 9938.2294921875,
@@ -123,67 +235,137 @@
       }
      },
      "costes_acumulados": 1677.7486572265625,
-     "ordenes_pendientes": [],
-     "creadas_el": null,
+     "ordenes_pendientes": [
+      {
+       "symbol": "EWZS",
+       "lado": "venta"
+      },
+      {
+       "symbol": "SLGL",
+       "lado": "venta"
+      },
+      {
+       "symbol": "LAES",
+       "lado": "venta"
+      },
+      {
+       "symbol": "FISN",
+       "lado": "venta"
+      },
+      {
+       "symbol": "BWET",
+       "lado": "venta"
+      },
+      {
+       "symbol": "ANVS",
+       "lado": "compra",
+       "importe_eur": 4010.03
+      },
+      {
+       "symbol": "BAH",
+       "lado": "compra",
+       "importe_eur": 2003.18
+      },
+      {
+       "symbol": "PEPE/USD",
+       "lado": "compra",
+       "importe_eur": 4010.03
+      },
+      {
+       "symbol": "SMMT",
+       "lado": "compra",
+       "importe_eur": 4010.03
+      },
+      {
+       "symbol": "CHTR",
+       "lado": "compra",
+       "importe_eur": 2664.3
+      },
+      {
+       "symbol": "RELY",
+       "lado": "compra",
+       "importe_eur": 2373.2
+      },
+      {
+       "symbol": "BNED",
+       "lado": "compra",
+       "importe_eur": 2122.02
+      }
+     ],
+     "creadas_el": "2026-12-15",
      "descartadas": [
       {
-       "symbol": "PUIG.MC",
+       "symbol": "WFF",
+       "lado": "venta",
+       "importe_eur": 4326.36,
+       "motivo": "el candidato no supera el coste del cambio",
+       "coste_evitado_eur": 46.86
+      },
+      {
+       "symbol": "ALGO/USD",
+       "lado": "venta",
+       "importe_eur": 2671.99,
+       "motivo": "el candidato no supera el coste del cambio",
+       "coste_evitado_eur": 54.37
+      },
+      {
+       "symbol": "MRO.L",
        "lado": "compra",
-       "importe_eur": 1082.04,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "IQMX",
+       "symbol": "ICLO",
        "lado": "compra",
-       "importe_eur": 1231.25,
+       "importe_eur": 1002.51,
+       "motivo": "posición demasiado pequeña para su comisión",
+       "coste_evitado_eur": 0.0
+      },
+      {
+       "symbol": "CT=F",
+       "lado": "compra",
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "USDMXN=X",
+       "symbol": "VGLT",
        "lado": "compra",
-       "importe_eur": 1082.04,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "SOYB",
+       "symbol": "^GSPTSE",
        "lado": "compra",
-       "importe_eur": 1082.04,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "^N225",
+       "symbol": "USDCHF=X",
        "lado": "compra",
-       "importe_eur": 1082.04,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 1.8
       },
       {
-       "symbol": "BIL",
+       "symbol": "HYEM",
        "lado": "compra",
-       "importe_eur": 1082.04,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 1.8
+       "coste_evitado_eur": 0.0
       },
       {
-       "symbol": "PBLS",
+       "symbol": "BENJ",
        "lado": "compra",
-       "importe_eur": 1672.97,
-       "motivo": "posición demasiado pequeña para su comisión",
-       "coste_evitado_eur": 1.8
-      },
-      {
-       "symbol": "KSTR",
-       "lado": "compra",
-       "importe_eur": 1766.12,
+       "importe_eur": 1002.51,
        "motivo": "posición demasiado pequeña para su comisión",
        "coste_evitado_eur": 0.0
       }
      ],
-     "ahorro_acumulado": 602.96
+     "ahorro_acumulado": 713.19
     }
    }
   },
