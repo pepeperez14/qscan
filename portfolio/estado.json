@@ -1,27 +1,15 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-12-15",
+ "ultima_fecha": "2026-12-16",
  "escenarios": {
   "corto": {
    "ultimo_rebalanceo": "2026-12-15",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
-     "efectivo": 4314.62158203125,
+     "efectivo": 3229.348876953125,
      "posiciones": {
-      "EWZS": {
-       "unidades": 286.16009521484375,
-       "coste_eur": 2812.33
-      },
-      "PUIG.MC": {
-       "unidades": 48.66865158081055,
-       "coste_eur": 1110.2
-      },
-      "IQMX": {
-       "unidades": 160.9017791748047,
-       "coste_eur": 1263.42
-      },
       "WFF": {
        "unidades": 29616.044921875,
        "coste_eur": 4443.78
@@ -30,111 +18,42 @@
        "unidades": 26821.99609375,
        "coste_eur": 2744.84
       },
-      "SLGL": {
-       "unidades": 17.731040954589844,
-       "coste_eur": 3427.61
+      "ANVS": {
+       "unidades": 3091.112060546875,
+       "coste_eur": 4168.8
       },
-      "PBLS": {
-       "unidades": 51.27225112915039,
-       "coste_eur": 1717.05
+      "BAH": {
+       "unidades": 21.703174591064453,
+       "coste_eur": 2081.99
       },
-      "LAES": {
-       "unidades": 641.2642822265625,
-       "coste_eur": 2104.43
+      "MRO.L": {
+       "unidades": 1.2593203783035278,
+       "coste_eur": 1041.45
       },
-      "FISN": {
-       "unidades": 1188.9207763671875,
-       "coste_eur": 3480.31
+      "PEPE/USD": {
+       "unidades": 1291049600.0,
+       "coste_eur": 4168.8
       },
-      "KSTR": {
-       "unidades": 102.3852310180664,
-       "coste_eur": 1812.71
+      "SMMT": {
+       "unidades": 193.27781677246094,
+       "coste_eur": 4168.8
       },
-      "BWET": {
-       "unidades": 5.94102668762207,
-       "coste_eur": 4443.78
+      "CHTR": {
+       "unidades": 17.408750534057617,
+       "coste_eur": 2769.45
+      },
+      "RELY": {
+       "unidades": 110.64469909667969,
+       "coste_eur": 2466.76
+      },
+      "BNED": {
+       "unidades": 142.6794891357422,
+       "coste_eur": 2205.57
       }
      },
-     "costes_acumulados": 1175.8724365234375,
-     "ordenes_pendientes": [
-      {
-       "symbol": "EWZS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "PUIG.MC",
-       "lado": "venta"
-      },
-      {
-       "symbol": "IQMX",
-       "lado": "venta"
-      },
-      {
-       "symbol": "SLGL",
-       "lado": "venta"
-      },
-      {
-       "symbol": "PBLS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "LAES",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FISN",
-       "lado": "venta"
-      },
-      {
-       "symbol": "KSTR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BWET",
-       "lado": "venta"
-      },
-      {
-       "symbol": "ANVS",
-       "lado": "compra",
-       "importe_eur": 4169.8
-      },
-      {
-       "symbol": "BAH",
-       "lado": "compra",
-       "importe_eur": 2082.99
-      },
-      {
-       "symbol": "MRO.L",
-       "lado": "compra",
-       "importe_eur": 1042.45
-      },
-      {
-       "symbol": "PEPE/USD",
-       "lado": "compra",
-       "importe_eur": 4169.8
-      },
-      {
-       "symbol": "SMMT",
-       "lado": "compra",
-       "importe_eur": 4169.8
-      },
-      {
-       "symbol": "CHTR",
-       "lado": "compra",
-       "importe_eur": 2770.45
-      },
-      {
-       "symbol": "RELY",
-       "lado": "compra",
-       "importe_eur": 2467.76
-      },
-      {
-       "symbol": "BNED",
-       "lado": "compra",
-       "importe_eur": 2206.57
-      }
-     ],
-     "creadas_el": "2026-12-15",
+     "costes_acumulados": 1241.0369873046875,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "WFF",
@@ -203,12 +122,8 @@
      "ahorro_acumulado": 316.14
     },
     "etoro": {
-     "efectivo": 9938.2294921875,
+     "efectivo": 3973.54638671875,
      "posiciones": {
-      "EWZS": {
-       "unidades": 278.72265625,
-       "coste_eur": 2739.51
-      },
       "WFF": {
        "unidades": 28840.689453125,
        "coste_eur": 4326.36
@@ -217,82 +132,38 @@
        "unidades": 25993.73046875,
        "coste_eur": 2671.99
       },
-      "SLGL": {
-       "unidades": 17.265851974487305,
-       "coste_eur": 3336.85
+      "ANVS": {
+       "unidades": 2972.794189453125,
+       "coste_eur": 4008.23
       },
-      "LAES": {
-       "unidades": 624.3436279296875,
-       "coste_eur": 2048.39
+      "BAH": {
+       "unidades": 20.868087768554688,
+       "coste_eur": 2001.38
       },
-      "FISN": {
-       "unidades": 1157.7337646484375,
-       "coste_eur": 3388.1699999999996
+      "PEPE/USD": {
+       "unidades": 1235788672.0,
+       "coste_eur": 4008.23
       },
-      "BWET": {
-       "unidades": 5.785872936248779,
-       "coste_eur": 4328.16
+      "SMMT": {
+       "unidades": 185.87974548339844,
+       "coste_eur": 4008.23
+      },
+      "CHTR": {
+       "unidades": 16.740644454956055,
+       "coste_eur": 2662.5
+      },
+      "RELY": {
+       "unidades": 106.39396667480469,
+       "coste_eur": 2371.3999999999996
+      },
+      "BNED": {
+       "unidades": 137.19241333007812,
+       "coste_eur": 2120.22
       }
      },
-     "costes_acumulados": 1677.7486572265625,
-     "ordenes_pendientes": [
-      {
-       "symbol": "EWZS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "SLGL",
-       "lado": "venta"
-      },
-      {
-       "symbol": "LAES",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FISN",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BWET",
-       "lado": "venta"
-      },
-      {
-       "symbol": "ANVS",
-       "lado": "compra",
-       "importe_eur": 4010.03
-      },
-      {
-       "symbol": "BAH",
-       "lado": "compra",
-       "importe_eur": 2003.18
-      },
-      {
-       "symbol": "PEPE/USD",
-       "lado": "compra",
-       "importe_eur": 4010.03
-      },
-      {
-       "symbol": "SMMT",
-       "lado": "compra",
-       "importe_eur": 4010.03
-      },
-      {
-       "symbol": "CHTR",
-       "lado": "compra",
-       "importe_eur": 2664.3
-      },
-      {
-       "symbol": "RELY",
-       "lado": "compra",
-       "importe_eur": 2373.2
-      },
-      {
-       "symbol": "BNED",
-       "lado": "compra",
-       "importe_eur": 2122.02
-      }
-     ],
-     "creadas_el": "2026-12-15",
+     "costes_acumulados": 1749.6708984375,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "WFF",
