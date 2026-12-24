@@ -1,137 +1,59 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-12-21",
+ "ultima_fecha": "2026-12-23",
  "escenarios": {
   "corto": {
    "ultimo_rebalanceo": "2026-12-21",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
-     "efectivo": 3229.348876953125,
+     "efectivo": 3757.920654296875,
      "posiciones": {
-      "WFF": {
-       "unidades": 29616.044921875,
-       "coste_eur": 4443.78
-      },
       "ALGO/USD": {
        "unidades": 26821.99609375,
        "coste_eur": 2744.84
       },
-      "ANVS": {
-       "unidades": 3091.112060546875,
-       "coste_eur": 4168.8
-      },
-      "BAH": {
-       "unidades": 21.703174591064453,
-       "coste_eur": 2081.99
-      },
-      "MRO.L": {
-       "unidades": 1.2593203783035278,
-       "coste_eur": 1041.45
-      },
-      "PEPE/USD": {
-       "unidades": 1291049600.0,
-       "coste_eur": 4168.8
-      },
-      "SMMT": {
-       "unidades": 193.27781677246094,
-       "coste_eur": 4168.8
-      },
-      "CHTR": {
-       "unidades": 17.408750534057617,
-       "coste_eur": 2769.45
-      },
-      "RELY": {
-       "unidades": 110.64469909667969,
-       "coste_eur": 2466.76
-      },
       "BNED": {
-       "unidades": 142.6794891357422,
-       "coste_eur": 2205.57
+       "unidades": 300.5634765625,
+       "coste_eur": 4621.360000000001
+      },
+      "FNKO": {
+       "unidades": 703.9766235351562,
+       "coste_eur": 4533.67
+      },
+      "BRVE": {
+       "unidades": 152.18258666992188,
+       "coste_eur": 5263.07
+      },
+      "MOD": {
+       "unidades": 22.32035255432129,
+       "coste_eur": 5263.07
+      },
+      "QNCX": {
+       "unidades": 80.94818878173828,
+       "coste_eur": 5263.07
+      },
+      "DMRA": {
+       "unidades": 155.93704223632812,
+       "coste_eur": 4849.25
+      },
+      "LQDW": {
+       "unidades": 62.38393020629883,
+       "coste_eur": 1315.02
+      },
+      "YSPC": {
+       "unidades": 118.343505859375,
+       "coste_eur": 4528.13
+      },
+      "CRTO": {
+       "unidades": 134.97222900390625,
+       "coste_eur": 3340.68
       }
      },
-     "costes_acumulados": 1241.0369873046875,
-     "ordenes_pendientes": [
-      {
-       "symbol": "WFF",
-       "lado": "venta"
-      },
-      {
-       "symbol": "ANVS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BAH",
-       "lado": "venta"
-      },
-      {
-       "symbol": "MRO.L",
-       "lado": "venta"
-      },
-      {
-       "symbol": "PEPE/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "SMMT",
-       "lado": "venta"
-      },
-      {
-       "symbol": "CHTR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "RELY",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BNED",
-       "lado": "compra",
-       "importe_eur": 2416.79
-      },
-      {
-       "symbol": "FNKO",
-       "lado": "compra",
-       "importe_eur": 4534.67
-      },
-      {
-       "symbol": "BRVE",
-       "lado": "compra",
-       "importe_eur": 5264.07
-      },
-      {
-       "symbol": "MOD",
-       "lado": "compra",
-       "importe_eur": 5264.07
-      },
-      {
-       "symbol": "QNCX",
-       "lado": "compra",
-       "importe_eur": 5264.07
-      },
-      {
-       "symbol": "DMRA",
-       "lado": "compra",
-       "importe_eur": 4850.25
-      },
-      {
-       "symbol": "LQDW",
-       "lado": "compra",
-       "importe_eur": 1316.02
-      },
-      {
-       "symbol": "YSPC",
-       "lado": "compra",
-       "importe_eur": 4529.13
-      },
-      {
-       "symbol": "CRTO",
-       "lado": "compra",
-       "importe_eur": 3341.68
-      }
-     ],
-     "creadas_el": "2026-12-21",
+     "costes_acumulados": 1331.3631591796875,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "ALGO/USD",
@@ -186,117 +108,48 @@
      "ahorro_acumulado": 351.12
     },
     "etoro": {
-     "efectivo": 3973.54638671875,
+     "efectivo": 4832.451171875,
      "posiciones": {
-      "WFF": {
-       "unidades": 28840.689453125,
-       "coste_eur": 4326.36
-      },
       "ALGO/USD": {
        "unidades": 25993.73046875,
        "coste_eur": 2671.99
       },
-      "ANVS": {
-       "unidades": 2972.794189453125,
-       "coste_eur": 4008.23
-      },
-      "BAH": {
-       "unidades": 20.868087768554688,
-       "coste_eur": 2001.38
-      },
-      "PEPE/USD": {
-       "unidades": 1235788672.0,
-       "coste_eur": 4008.23
-      },
-      "SMMT": {
-       "unidades": 185.87974548339844,
-       "coste_eur": 4008.23
-      },
-      "CHTR": {
-       "unidades": 16.740644454956055,
-       "coste_eur": 2662.5
-      },
-      "RELY": {
-       "unidades": 106.39396667480469,
-       "coste_eur": 2371.3999999999996
-      },
       "BNED": {
-       "unidades": 137.19241333007812,
-       "coste_eur": 2120.22
+       "unidades": 289.4814758300781,
+       "coste_eur": 4449.82
+      },
+      "FNKO": {
+       "unidades": 678.0128173828125,
+       "coste_eur": 4365.37
+      },
+      "BRVE": {
+       "unidades": 146.57351684570312,
+       "coste_eur": 5067.82
+      },
+      "MOD": {
+       "unidades": 21.497678756713867,
+       "coste_eur": 5067.82
+      },
+      "QNCX": {
+       "unidades": 77.96463775634766,
+       "coste_eur": 5067.82
+      },
+      "DMRA": {
+       "unidades": 150.1876220703125,
+       "coste_eur": 4669.29
+      },
+      "YSPC": {
+       "unidades": 113.98609161376953,
+       "coste_eur": 4361.84
+      },
+      "CRTO": {
+       "unidades": 129.98509216308594,
+       "coste_eur": 3216.4399999999996
       }
      },
-     "costes_acumulados": 1749.6708984375,
-     "ordenes_pendientes": [
-      {
-       "symbol": "WFF",
-       "lado": "venta"
-      },
-      {
-       "symbol": "ANVS",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BAH",
-       "lado": "venta"
-      },
-      {
-       "symbol": "PEPE/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "SMMT",
-       "lado": "venta"
-      },
-      {
-       "symbol": "CHTR",
-       "lado": "venta"
-      },
-      {
-       "symbol": "RELY",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BNED",
-       "lado": "compra",
-       "importe_eur": 2331.4
-      },
-      {
-       "symbol": "FNKO",
-       "lado": "compra",
-       "importe_eur": 4367.17
-      },
-      {
-       "symbol": "BRVE",
-       "lado": "compra",
-       "importe_eur": 5069.62
-      },
-      {
-       "symbol": "MOD",
-       "lado": "compra",
-       "importe_eur": 5069.62
-      },
-      {
-       "symbol": "QNCX",
-       "lado": "compra",
-       "importe_eur": 5069.62
-      },
-      {
-       "symbol": "DMRA",
-       "lado": "compra",
-       "importe_eur": 4671.09
-      },
-      {
-       "symbol": "YSPC",
-       "lado": "compra",
-       "importe_eur": 4361.84
-      },
-      {
-       "symbol": "CRTO",
-       "lado": "compra",
-       "importe_eur": 3218.24
-      }
-     ],
-     "creadas_el": "2026-12-21",
+     "costes_acumulados": 1850.117431640625,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "ALGO/USD",
