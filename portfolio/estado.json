@@ -1,155 +1,63 @@
 {
  "capital_inicial": 40000.0,
  "inicio": "2026-08-14",
- "ultima_fecha": "2026-12-28",
+ "ultima_fecha": "2026-12-29",
  "escenarios": {
   "corto": {
    "ultimo_rebalanceo": "2026-12-28",
    "pesos_evidencia": null,
    "brokers": {
     "trade_republic": {
-     "efectivo": 3757.920654296875,
+     "efectivo": 6547.55078125,
      "posiciones": {
-      "ALGO/USD": {
-       "unidades": 26821.99609375,
-       "coste_eur": 2744.84
+      "OCC": {
+       "unidades": 577.2052612304688,
+       "coste_eur": 6027.56
       },
-      "BNED": {
-       "unidades": 300.5634765625,
-       "coste_eur": 4621.360000000001
+      "FEIM": {
+       "unidades": 45.7620849609375,
+       "coste_eur": 3962.87
       },
-      "FNKO": {
-       "unidades": 703.9766235351562,
-       "coste_eur": 4533.67
+      "COMT": {
+       "unidades": 233.85142517089844,
+       "coste_eur": 4632.54
       },
-      "BRVE": {
-       "unidades": 152.18258666992188,
-       "coste_eur": 5263.07
+      "USELESS/USD": {
+       "unidades": 62728.1171875,
+       "coste_eur": 6526.34
       },
-      "MOD": {
-       "unidades": 22.32035255432129,
-       "coste_eur": 5263.07
+      "IQMX": {
+       "unidades": 201.99058532714844,
+       "coste_eur": 2404.7
       },
-      "QNCX": {
-       "unidades": 80.94818878173828,
-       "coste_eur": 5263.07
+      "SSTK": {
+       "unidades": 1193.19091796875,
+       "coste_eur": 3131.8
       },
-      "DMRA": {
-       "unidades": 155.93704223632812,
-       "coste_eur": 4849.25
+      "LSCC": {
+       "unidades": 15.604246139526367,
+       "coste_eur": 2633.82
       },
-      "LQDW": {
-       "unidades": 62.38393020629883,
-       "coste_eur": 1315.02
+      "IMMR": {
+       "unidades": 185.67169189453125,
+       "coste_eur": 1630.84
       },
-      "YSPC": {
-       "unidades": 118.343505859375,
-       "coste_eur": 4528.13
+      "TLS": {
+       "unidades": 228.5323486328125,
+       "coste_eur": 2607.14
       },
-      "CRTO": {
-       "unidades": 134.97222900390625,
-       "coste_eur": 3340.68
+      "LFTO": {
+       "unidades": 88.40081024169922,
+       "coste_eur": 2819.14
+      },
+      "BB": {
+       "unidades": 187.55630493164062,
+       "coste_eur": 2299.67
       }
      },
-     "costes_acumulados": 1331.3631591796875,
-     "ordenes_pendientes": [
-      {
-       "symbol": "ALGO/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BNED",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FNKO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BRVE",
-       "lado": "venta"
-      },
-      {
-       "symbol": "MOD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "QNCX",
-       "lado": "venta"
-      },
-      {
-       "symbol": "DMRA",
-       "lado": "venta"
-      },
-      {
-       "symbol": "LQDW",
-       "lado": "venta"
-      },
-      {
-       "symbol": "YSPC",
-       "lado": "venta"
-      },
-      {
-       "symbol": "CRTO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "OCC",
-       "lado": "compra",
-       "importe_eur": 6028.56
-      },
-      {
-       "symbol": "FEIM",
-       "lado": "compra",
-       "importe_eur": 3963.87
-      },
-      {
-       "symbol": "COMT",
-       "lado": "compra",
-       "importe_eur": 4633.54
-      },
-      {
-       "symbol": "USELESS/USD",
-       "lado": "compra",
-       "importe_eur": 6527.34
-      },
-      {
-       "symbol": "IQMX",
-       "lado": "compra",
-       "importe_eur": 2405.7
-      },
-      {
-       "symbol": "SSTK",
-       "lado": "compra",
-       "importe_eur": 3132.8
-      },
-      {
-       "symbol": "LSCC",
-       "lado": "compra",
-       "importe_eur": 2634.82
-      },
-      {
-       "symbol": "IMMR",
-       "lado": "compra",
-       "importe_eur": 1631.84
-      },
-      {
-       "symbol": "TLS",
-       "lado": "compra",
-       "importe_eur": 2608.14
-      },
-      {
-       "symbol": "LFTO",
-       "lado": "compra",
-       "importe_eur": 2820.14
-      },
-      {
-       "symbol": "BB",
-       "lado": "compra",
-       "importe_eur": 2300.67
-      }
-     ],
-     "creadas_el": "2026-12-28",
+     "costes_acumulados": 1447.791015625,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "PDBC",
@@ -183,135 +91,52 @@
      "ahorro_acumulado": 360.18
     },
     "etoro": {
-     "efectivo": 4832.451171875,
+     "efectivo": 7859.6279296875,
      "posiciones": {
-      "ALGO/USD": {
-       "unidades": 25993.73046875,
-       "coste_eur": 2671.99
+      "OCC": {
+       "unidades": 555.484619140625,
+       "coste_eur": 5799.29
       },
-      "BNED": {
-       "unidades": 289.4814758300781,
-       "coste_eur": 4449.82
+      "FEIM": {
+       "unidades": 44.03676986694336,
+       "coste_eur": 3812.5099999999998
       },
-      "FNKO": {
-       "unidades": 678.0128173828125,
-       "coste_eur": 4365.37
+      "COMT": {
+       "unidades": 225.05398559570312,
+       "coste_eur": 4458.71
       },
-      "BRVE": {
-       "unidades": 146.57351684570312,
-       "coste_eur": 5067.82
+      "USELESS/USD": {
+       "unidades": 60084.265625,
+       "coste_eur": 6279.26
       },
-      "MOD": {
-       "unidades": 21.497678756713867,
-       "coste_eur": 5067.82
+      "IQMX": {
+       "unidades": 194.34739685058594,
+       "coste_eur": 2313.1299999999997
       },
-      "QNCX": {
-       "unidades": 77.96463775634766,
-       "coste_eur": 5067.82
+      "SSTK": {
+       "unidades": 1148.1358642578125,
+       "coste_eur": 3012.79
       },
-      "DMRA": {
-       "unidades": 150.1876220703125,
-       "coste_eur": 4669.29
+      "LSCC": {
+       "unidades": 15.01429557800293,
+       "coste_eur": 2533.6099999999997
       },
-      "YSPC": {
-       "unidades": 113.98609161376953,
-       "coste_eur": 4361.84
+      "TLS": {
+       "unidades": 219.89089965820312,
+       "coste_eur": 2507.93
       },
-      "CRTO": {
-       "unidades": 129.98509216308594,
-       "coste_eur": 3216.4399999999996
+      "LFTO": {
+       "unidades": 85.06023406982422,
+       "coste_eur": 2711.93
+      },
+      "BB": {
+       "unidades": 180.45693969726562,
+       "coste_eur": 2212.0699999999997
       }
      },
-     "costes_acumulados": 1850.117431640625,
-     "ordenes_pendientes": [
-      {
-       "symbol": "ALGO/USD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BNED",
-       "lado": "venta"
-      },
-      {
-       "symbol": "FNKO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "BRVE",
-       "lado": "venta"
-      },
-      {
-       "symbol": "MOD",
-       "lado": "venta"
-      },
-      {
-       "symbol": "QNCX",
-       "lado": "venta"
-      },
-      {
-       "symbol": "DMRA",
-       "lado": "venta"
-      },
-      {
-       "symbol": "YSPC",
-       "lado": "venta"
-      },
-      {
-       "symbol": "CRTO",
-       "lado": "venta"
-      },
-      {
-       "symbol": "OCC",
-       "lado": "compra",
-       "importe_eur": 5801.09
-      },
-      {
-       "symbol": "FEIM",
-       "lado": "compra",
-       "importe_eur": 3814.31
-      },
-      {
-       "symbol": "COMT",
-       "lado": "compra",
-       "importe_eur": 4458.71
-      },
-      {
-       "symbol": "USELESS/USD",
-       "lado": "compra",
-       "importe_eur": 6281.06
-      },
-      {
-       "symbol": "IQMX",
-       "lado": "compra",
-       "importe_eur": 2314.93
-      },
-      {
-       "symbol": "SSTK",
-       "lado": "compra",
-       "importe_eur": 3014.59
-      },
-      {
-       "symbol": "LSCC",
-       "lado": "compra",
-       "importe_eur": 2535.41
-      },
-      {
-       "symbol": "TLS",
-       "lado": "compra",
-       "importe_eur": 2509.73
-      },
-      {
-       "symbol": "LFTO",
-       "lado": "compra",
-       "importe_eur": 2713.73
-      },
-      {
-       "symbol": "BB",
-       "lado": "compra",
-       "importe_eur": 2213.87
-      }
-     ],
-     "creadas_el": "2026-12-28",
+     "costes_acumulados": 1997.2156982421875,
+     "ordenes_pendientes": [],
+     "creadas_el": null,
      "descartadas": [
       {
        "symbol": "PDBC",
